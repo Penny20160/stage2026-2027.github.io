@@ -386,6 +386,72 @@ const data = [{
             {
                 "src":"Image (20).jpg"
             }]
-    }]
+    },
+    {
+        "label": "Week 10",
+        "dagen": [{
+            "datum": "02-11-2026",
+            "entries": [{
+                "text": "Ik wilde vandaag gaan fietsen, maar dit liep een beetje anders. René had een Tablet die gebruikt kon worden om foto's te maken en notities te maken. Αlleen was die al een tijd niet gebruikt en was dus leeg. Dus ben ik maar op kantoor gebleven terwijl de tablet zich vol aan het laden was. Ik heb eerst de laatste adressen toegevoegd en daarna heb ik ongeveer 12 formulieren ingevuld. Daarna ben ik naar huis gegaan. "
+            }]
+        },
+            {
+                "datum": "03-11-2026",
+                "entries": [{
+                    "text": "Vandaag ben ik wel gaan fietsen. Ik moest alleen wel de reguliere camera meenemen, want de onedrive van de tablet had het wachtwoord nodig en die was door iedereen vergeten. Dus ik ben met de camera en de tablet op weg gegaan. Ik besloot eerst naar de objecten in een uithoek te gaan, dan had ik die maar gehad. Ik had ook een rolmaat meegenomen, maar ik kwam erachter dat dat niet bepaald handig was als een object een bepaalde groote had. Uiteindelijk heb ik de Meet app gebruikt die op m'n telefoon stond om dat op te lossen. Het volgende object waar ik naartoe ging stond op een afgesloten terrein dus die kon ik niet goed inspecteren/fotograveren. 200 meter verder zou nog een object staan, maar die bleek weg te zijn gehcald. Dat ook weer doorgegeven. Hierna nog twee gedaan en terug gereden om een beetje op te warmen en te lunchen. S'middags ben ik naar de havenkade gegaan en daar nog een stuk of 6 objecten gefotograveerd en ge-inspecteerd voordat ik weer terug ben gegaan. Het wachtwoord van de tablet wordt bij de IT'er nagevraagd, dus die heb ik hopelijk morgen. "
+                }]
+            },
+            {
+                "datum": "04-11-2026",
+               "entries": [{
+                "text":"Het wachtwoord werdt rond half twee aangeleverd dus besloot ik maar om de objecten waar ik gisteren was geweest te verwerken. Er kwam vandaag ook een metaal specialist om de Kroningslantaarn te inspecteren dus daar ben ik ook mee naartoe geweest. Verder is er niks bijzonders gebeurd."
+                }]  
+            },
+            {
+                "datum": "05-11-2026",
+                "entries": [{
+                "text":"Vandaag ben ik naar het centrum gegaan om de foto's te maken. Dit ging best redelijk. Het enige object dat ik niet helemaal goed kon vinden was een set Stolpersteine die ik uiteindelijk vond door het aan een stel leraren van een basisschool te vragen. Verder was er niks bijzonder gebeurd."
+                }]
+                },
+            {
+                "datum": "06-11-2026",
+                "entries": [{
+                "text":"Vandaag ben ik naar Noord de hele dag gegaan. Ik heb 18 objecten gefotograveerd en ge-inspecteerd. Ik kon tijdens lunch niet terug dus ik ben in een winkelcentrum gestopt om te lunchen en een warme chocolade melk te halen.Verder is er niks bijzonders gebeurd."
+                }]
+                }]
+    },
+    {
+        "label": "Week 11",
+        "dagen": [{
+            "datum": "09-11-2026",
+            "entries":[ {
+                "text":"Vandaag had ik terugkomdag dus is er vrij weinig te beschrijven."
+            }]
+        },
+            {
+                "datum": "10-11-2026",
+                "entries": [{
+                    "text":"Vandaag heb ik de rest van de objecten in Holy gedaan. Dit waren zo'n 16 objecten. Er waren een paar objecten bij die ik niet volledig kon vinden. Ik was om kwart over drie weer terug op kantoor en heb toen de foto's op de computer ingeladen. Daarna was het tijd om naar huis te gaan."}]
+            },
+            {
+                "datum": "11-11-2026",
+                "entries": [{
+                    "text":"Vandaag ben ik binnen gebleven en ben dus verder gegaan met bijwerken van de objecten van Vlaardingen. Om 1 uur kwam hebben we een stagegesprek gehad met  Krijn. Hier kwam uit dat ik het eigenlijk als een stagiair best goed doe. Verder is er weinig gebeurt. "
+                }]
+            },
+            {
+                "datum": "12-11-2026",
+                "entries": [{
+                    "text":"Ik ben vandaag anderhalf uur buiten geweest in het centrum. Ik heb 8 objecten ge-inspecteerd. Daarna heb ik de foto's georganiseerd en nog 2 formulieren bijgewerkt."
+                }]
+            },
+            {
+                "datum": "13-11-2026",
+                "entries": [{
+                    "text":"Ik heb eerst twee formulieren bijgewerkt door het weer. Daarna heb ik 4,5 uur objecten ge-inspecteerd. Het enige object dat vermoedelijk is weggehaald was een object bij een school. Daarna heb ik de foto's weer geordend . Verder is er weinig bijzonder gebeurd."
+                }]
+            }]
+    }
+    ]
     
 
