@@ -550,6 +550,39 @@ const data = [{
                     "text":"Vandaag heb ik alleen formulieren ingevuld. Ik heb 11 formulieren ingevuld."
                 }]
             }]
+    },
+    {
+        "label": "Week 15",
+        "dagen": [{
+            "datum": "07-12-2026",
+            "entries": [{
+                "text":"Ik ben vandaag naar twee scholen geweest. Daar heb ik 3 objecten ge-inspecteerd. Daarna heb ik 9 formulieren ingevuld."
+            }]
+        },
+            {
+                "datum": "08-12-2026",
+                "entries": [{
+                    "text":"Ik ben vandaag naar 3 scholen geweest. Daar heb ik 4 objecten ge-inspecteerd. Dit ging best prima. Daarna heb ik 3 formulieren ingevuld. Daarnaast hebben Rene en ik de bus ingeladen voor morgen. Morgen gaan we namelijk naar Belgie."
+                }]
+            },
+            {
+                "datum": "09-12-2026",
+                "entries": [{
+                    "text":"Vandaag gingen we naar Belgie om een object te inspecteren. Voor dit object moet ik een offerte maken. De calculatie heb ik toen ik terug was voorbereid. Ik moet een offerte maken met 2 optie's. Hier heb ik tot donderdag 17-12-2026 de tijd voor."
+                }]
+            },
+            {
+                "datum": "10-12-2026",
+                "entries": [{
+                    "text":"Vandaag heb ik eerst de calculaties gemaakt. Ik wil eerst de prijs checken voor ik de offerte maak. Het wordt op dit moment eerst een prijsindicatie. Er moeten namelijk een aantal testen gedaan worden. Dit kan alleen niet voor volgende week donderdag. Verder heb ik twee formulieren ingevuld."
+                }]
+            },
+            {
+                "datum": "11-12-2026",
+                "entries": [{
+                    "text":"Vandaag ben ik eerst met Guillermo naar Utrecht geweest. Daar moesten we 4 blazoenen afleveren en 3 meenemen. Dit ging best prima. Rene was niet helemaal lekker dus hij kon niet mijn calculaties controleren. Ik heb toen dus 3 formulieren ingevuld. "
+                }]
+            }]
     }
     ]
     
