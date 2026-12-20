@@ -583,6 +583,40 @@ const data = [{
                     "text":"Vandaag ben ik eerst met Guillermo naar Utrecht geweest. Daar moesten we 4 blazoenen afleveren en 3 meenemen. Dit ging best prima. Rene was niet helemaal lekker dus hij kon niet mijn calculaties controleren. Ik heb toen dus 3 formulieren ingevuld. "
                 }]
             }]
+    },
+    {
+        "label": "Week 16",
+        "dagen": [{
+            "datum": "14-12-2026",
+            "entries": [{
+                "text":"Ik ben vandaag eerst naar de stadsgehoorzaal gegaan. Daar heb ik 3 objecten geinspecteerd. Daarna heb ik samen met Rene mijn calculatie bekeken. De deadline van de offerte is verplaatst naar 8 januari. De tijden waren nog te laag dus die ga ik aanpassen. Ik heb dat daarna gelijk gedaan. Verder heb ik een start gemaakt met de bestelbon. Daarnaast is de verlichting van 1 van de kunstobjecten stuk. Daar ben ik dus ook nog naartoe geweest met rene. De stroomkast ervan is op slot dus daar moeten we de sleutel nog van regelen. Morgen ga ik kunstobjecten afleveren."
+            }]
+        },
+            {
+                "datum": "15-12-2026",
+                "entries": [{
+                    "text":"Vandaag heb ik eerst kunstobjecten afgeleverd bij mensen waar ik al eerder was geweest. Daarnaast moest ik meehelpen met het ophangen. Het afleveren ging goed, het ophangen ... ging oke. Rene heeft me uiteindelijk een beetje geholpen met het schroeven. Daarna reden we door naar Tilburg om nog een kunstobject af te leveren. Verder hebben we de sleutel van de stroomkast opgehaald. Toen we terug waren op kantoor heb ik de bestelbon afgemaakt. Toen ben ik naar huis gegaan."
+                }]
+            },
+            {
+                "datum": "16-12-2026",
+                "entries": [{
+                    "text":"Ik ben vandaag eerst naar twee scholen geweest om daar twee objecten te inspecteren. Daarna heb ik twee formulieren ingevuld. Daarna gingen we naar het object waar de stroom stuk van is. We hadden nu de sleutel dus we dachten we kunnen erin. Het slot was echter vastgeroest dus we moeten later terug om het slot open te zagen. De spullen hiervoor moeten besteld worden dus dat wordt waarschijnlijk vrijdag. Daarna heb ik nog 2 formulieren ingevuld."
+                }]
+            },
+            {
+                "datum": "17-12-2026",
+                "entries": [{
+                    "text":"Ik heb vandaag 8 formulieren ingevuld.Daarnaast heb ik afgesproken met rene dat we morgen mijn calculatie bekijken. Verder is er weinig gebeurd."
+                    
+                }]
+            },
+            {
+                "datum": "18-12-2026",
+                "entries": [{
+                    "text":"Vandaag begon ik met het invullen van 4 formulieren. Daarna hebben we het slot van die kast opengemaakt. Er is ergens kortsluiting ontstaan. Dit betekent dat we een electricien moet worden geregeld. Daarna heb ik de calculatie laten nakijken. Conclusie ik mis praktijkervaring met calculeren voor kunstobjecten. Ik heb wat te weinig kwasten ingevuld en heb nog steeds te weinig tijd geschreven. De rest van de dag heb ik gewerkt aan het fixen hiervan."
+                }]
+            }]
     }
     ]
     
